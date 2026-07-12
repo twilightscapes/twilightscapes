@@ -1,0 +1,26 @@
+{
+  "github": "twilightscapes",
+  "camera": "Twilightscapes",
+  "bio": "Twililghtscapes - Shoot Create Display",
+  "showDates": true,
+  "mastodon": "",
+  "author": "Twililghtscapes",
+  "logo": {
+    "type": "text",
+    "image": "",
+    "text": ""
+  },
+  "enableSocial": true,
+  "navStyle": "float",
+  "instagram": "",
+  "location": "USA",
+  "title": "Twililghtscapes",
+  "avatar": "/images/avatar.jpg",
+  "description": "A photography site on the Pirate Social network",
+  "cloudinary": {
+    "enabled": false,
+    "cloudName": "",
+    "apiKey": ""
+  },
+  "giphyKey": ""
+}
